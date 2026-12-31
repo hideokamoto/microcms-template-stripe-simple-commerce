@@ -26,7 +26,7 @@ Stripe Checkoutにリダイレクトします。
 
 Next.jsが利用できる環境をご利用ください。
 
-- Node.js 16.8 or later.
+- Node.js 22, 24, or 26 or later.
 - macOS, Windows (including WSL), and Linux are supported.
 
 https://nextjs.org/docs/getting-started/installation
